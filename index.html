@@ -1,391 +1,289 @@
 <!DOCTYPE html>
 <html lang="es">
-  <!-- explicacion: lo primero que deben incluir dentro del documento html es el head, 
-    dentro de el agregaremos titulo, enlaces a hojas de estilo y fuentes entre otras cosas -->
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Portfolio</title>
-    <link rel="stylesheet" href="style.css" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon" />
-  </head>
-  <!-- repaso de la estructura del head -->
-  <!-- explicacion: Luego deben agregar el body -->
-  <body class="scroll">
-    <!-- explicacion: dentro del body lo primero que deben agregar es el header y la barra de navegacion -->
-    <header class="encabezado">
-      <nav class="navegacion">
-        <a class="navegacion__enlace" href="#presentacion">
-          <h2 class="navegacion__titulo">Porfolio</h2>
-        </a>
-        <ul class="enlaces">
-          <li class="enlaces__item">
-            <a class="enlaces__enlace" href="#presentacion">Inicio</a>
-          </li>
-          <li class="enlaces__item">
-            <a class="enlaces__enlace" href="#sobre-mi">Sobre mi</a>
-          </li>
-          <li class="enlaces__item">
-            <a class="enlaces__enlace" href="#proyectos">Proyectos</a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Juan Bocek: tiendas online, programas empresariales a medida, marketing digital, redes sociales y diseño gráfico orientados a vender y facturar." />
+  <title>Juan Bocek | Soluciones que venden y facturan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="#inicio">Juan <span>Bocek</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link" href="#enfoque">Enfoque</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proceso">Proceso</a></li>
+          <li class="nav-item"><a class="nav-link" href="#consulta">Consulta</a></li>
+          <li class="nav-item ms-lg-2">
+            <a class="btn btn-gold btn-sm" href="#consulta">Pedir presupuesto</a>
           </li>
         </ul>
-      </nav>
-    </header>
-    <!-- repaso de la estructura del header y explicacion de los enlaces -->
+      </div>
+    </div>
+  </nav>
 
-    <!-- explicacion: A continuacion incluiremos la etiqueta main -->
-    <main class="principal">
-      <!-- explicacion: dentro de esta etiqueta agregaremos las diferentes secciones de nuestra página -->
-
-      <!-- explicacion: Comenzaremos incluyendo una vista de presentacion -->
-      <section class="presentacion" id="presentacion">
-        <div class="presentacion__contenedor_info">
-          <h1 class="presentacion__titulo">Juan Ramon Bocek</h1>
-          <p class="presentacion__parrafo">
-            Desarrollador Ful stack especialidad tienda online y Marketing digital. Área Farcéutica.
+  <header class="hero" id="inicio">
+    <div class="hero-glow"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center min-vh-100 py-5">
+        <div class="col-lg-7">
+          <p class="eyebrow">Desarrollo · Marketing · Diseño</p>
+          <h1>Soluciones digitales que <em>venden</em> y <em>facturan</em>.</h1>
+          <p class="lead-copy">
+            Soy Juan Bocek. Desarrollo tiendas online que venden, programas empresariales a medida,
+            marketing digital, redes sociales y diseños gráficos pensados para generar ventas
+            y alcanzar tus objetivos.
           </p>
-          <div class="presentacion__contenedor_botones">
-            <a href="#sobre-mi" class="boton" role="button">Sobre mí</a>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="#consulta" class="btn btn-gold btn-lg">Hacer una consulta</a>
+            <a class="btn btn-whatsapp btn-lg" href="https://wa.me/5493644174484?text=Hola%20Juan%20he%20visto%20tu%20porfolio%20y%20me%20comunico%20para%20" target="_blank" rel="noopener noreferrer">
+              <i class="bi bi-whatsapp"></i> WhatsApp
+            </a>
+            <a href="#servicios" class="btn btn-outline-light btn-lg">Ver servicios</a>
           </div>
         </div>
-      </section>
-      <!-- repaso de las partes de la seccion -->
-
-      <!-- explicacion: Ahora agregaremos una seccion donde nos explayaremos 
-        sobre nuestra historia personal, para ello escribiremos lo siguiente -->
-      <article class="articulo sobre_mi" id="sobre-mi">
-        <h2 class="articulo__titulo">Un poco sobre mi</h2>
-        <div class="articulo__contenedor_descripciones">
-          <section class="seccion_descripcion">
-            <div class="seccion_descripcion__porta_retrato">
-              <img
-                class="seccion_descripcion__imagen"
-                src="./assets/images/profile/trabajo2.jpg"
-                alt="foto trabajando en la oficina"
-                title="trabajando en la oficina"
-              />
-            </div>
-            <div
-              class="seccion_descripcion__info scroll scroll_fino scroll_gris"
-              aria-label="descripcion personal"
-            >
-              <h3 class="seccion_descripcion__titulo" id="mi_historia_titulo">
-                Mi historia
-              </h3>
-              <p
-                class="seccion_descripcion__parrafo"
-                aria-label="Detalles de mi historia"
-                aria-describedby="mi_historia_titulo"
-              >
-                 Hola me llamo Juan tengo 30 años soy casado y tengo 2 hijas, actualmente trabajo en una farmacia de mi
-              querida Saenz Peña hace mas de 10 años.
-              </p>
-              <p>
-                Soy un amante de la tecnologia, la robotica y la comunicación, desde hace mas de 5
-              años estoy en este campo. Mi último proyecto fuero tienda virtual y un programa de gestión de alumnos y cuotas 
-              para una institución educativa.
-              </p>
-              <p
-                class="seccion_descripcion__parrafo"
-                aria-label="Detalles de mi historia"
-                aria-describedby="mi_historia_titulo"
-              >
-               En cuanto a estudios siempre me gustaron los negocios y la tecnología, constantemente tomo cursos y me mantengo
-               actualizados en estos temas. Me he recibido del secundario con el título de Técnico en informática profesional y personal y 
-               he tomado cursos de programación en lenguaje como python y javaScript, Bases de datos, Marketing, Tienda Web con Wordprees y actualmente IA y N8N.
-              Curso de reparador de pc, Instalador de camaras de seguridad y alarma. 
-              </p>
-              <p
-                class="seccion_descripcion__parrafo"
-                aria-label="Detalles de mi historia"
-                aria-describedby="mi_historia_titulo"
-              >
-               En cuanto a historial laboral he emprendido negocio de Lavadero de autos y Diseño Gráfico con publicidad callejera y redes sociales. 
-               Trabaje como cajero en un conocido bar "Sarava" y actualmente trabajo hace más de 10 años en una reconocida farmacia "itati II" cuya tarea que hago es:
-               atención al público, obra sociales y perfumería, recepción y acomodo de medicamentos, control de stock y vencimiento, cadete.
-
-              </p>
-              Actualmente me encuentro en la búsqueda de una mejora laboral y obtener mi primer trabajo como programador.
-              <p
-                class="seccion_descripcion__parrafo"
-                aria-label="Detalles de mi historia"
-                aria-describedby="mi_historia_titulo"
-              >
-                
-              </p>
-            </div>
-          </section>
-          <!-- explicacion: seguidamente tendremos una seccion muy similar a la anterior 
-            pero cambiaremos el orden de los elementos dejando la imagen al final -->
-          <section class="seccion_descripcion">
-            <div
-              class="seccion_descripcion__info scroll scroll_fino scroll_gris"
-              aria-label="descripcion personal"
-            >
-              <h3 class="seccion_descripcion__titulo" id="mis_hobbies_titulo">
-                Mis hobbies
-              </h3>
-              <p
-                class="seccion_descripcion__parrafo"
-                aria-label="Detalles de mis hobbies"
-                aria-describedby="mis_hobbies_titulo"
-              >
-                Me gusta en mi tiempo libre aprender a temas relacionado a lo que me dedico. 
-              </p>
-              <p
-                class="seccion_descripcion__parrafo"
-                aria-label="Detalles de mis hobbies"
-                aria-describedby="mis_hobbies_titulo"
-              >
-                Tambien leer, estudiar, juego al voley y me apasiona la musica. 
-              </p>
-              <p
-                class="seccion_descripcion__parrafo"
-                aria-label="Detalles de mis hobbies"
-                aria-describedby="mis_hobbies_titulo"
-              >
-              
-            </div>
-            <div class="seccion_descripcion__porta_retrato">
-              <img
-                class="seccion_descripcion__imagen seccion_descripcion__imagen_variante"
-                src="./assets/images/profile/trabajo3.jpg"
-                alt="foto mientras me encontraba en una reunion de trabajo"
-                title="selfie en una reunion"
-              />
-            </div>
-          </section>
+        <div class="col-lg-5 mt-5 mt-lg-0">
+          <div class="hero-card">
+            <p class="hero-card-kicker">Qué vas a lograr</p>
+            <ul class="hero-list">
+              <li><i class="bi bi-bag-check"></i> Tiendas online listas para vender</li>
+              <li><i class="bi bi-cpu"></i> Sistemas a medida para tu operación</li>
+              <li><i class="bi bi-megaphone"></i> Campañas y redes que atraen clientes</li>
+              <li><i class="bi bi-palette"></i> Piezas gráficas que convierten</li>
+            </ul>
+          </div>
         </div>
-      </article>
-      <!-- repaso article sobre mi y su estructura -->
+      </div>
+    </div>
+  </header>
 
-      <!-- explicacion: En la seccion que sigue agregaremos los proyectos en los que trabajaron,
-      no se preocupen si todavia no cuentan con ninguno, en el momento que comiencen a construirlos 
-      podran ir actualizando la informacion de esta seccion -->
-      <article class="articulo proyectos" id="proyectos">
-        <h2 class="articulo__titulo">Mis proyectos</h2>
-        <div class="contenedor_tarjetas_grid">
-          <article
-            class="tarjeta"
-            aria-label="presentacion de proyecto personal"
-          >
-            <img
-              class="tarjeta__imagen"
-              src="./assets/images/proyectos/paisaje.jpg"
-              alt="imagen del proyecto"
-              title="proyecto 1"
-            />
-            <div class="tarjeta__contenido">
-              <h3 class="tarjeta__titulo" id="titulo_proyecto_1">Blog</h3>
-              <span class="tarjeta__divisor"></span>
-              <p
-                class="tarjeta__parrafo scroll scroll_fino"
-                aria-label="descripcion de proyecto personal"
-                aria-describedby="titulo_proyecto_1"
-              >
-                Blog de articulos especificos con Python y django
-              </p>
-            </div>
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Servicios</p>
+        <h2>Todo lo que necesitás para crecer y facturar</h2>
+        <p>Cada servicio está pensado para un resultado concreto: más consultas, más ventas y más control del negocio.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-6 col-xl-3">
+          <article class="service-card h-100">
+            <div class="icon-wrap"><i class="bi bi-shop"></i></div>
+            <h3>Tiendas online</h3>
+            <p>Desarrollo e-commerce orientado a la conversión: catálogo claro, checkout simple y una experiencia que invita a comprar.</p>
           </article>
-          <!-- explicacion: pueden agregar tantas tarjetas como deseen, para ejemplificar agregaremos seis. 
-            Podemos hacerlo simplemente copiando y pegando. Yo en mi caso en algunas tarjetas agregare un pequeño cambio a los botones  -->
-          <article
-            class="tarjeta"
-            aria-label="presentacion de proyecto personal"
-          >
-            <img
-              class="tarjeta__imagen"
-              src="./assets/images/proyectos/juegos.jpg"
-              alt="imagen del proyecto"
-              title="proyecto 2"
-            />
-            <div class="tarjeta__contenido">
-              <h3 class="tarjeta__titulo" id="titulo_proyecto_2">Tienda Virtual</h3>
-              <span class="tarjeta__divisor"></span>
-              <p
-                class="tarjeta__parrafo scroll scroll_fino scroll_gris"
-                aria-label="descripcion de proyecto personal"
-                aria-describedby="titulo_proyecto_2"
-              >
-                Creación de una tienda Virtual con Python y django, con carrito de compras,
-                menú de navegación, contactos con bootstrap.
-              </p>
-            </div>
-         
-          </article>
-          <article
-            class="tarjeta"
-            aria-label="presentacion de proyecto personal"
-          >
-            <img
-              class="tarjeta__imagen"
-              src="./assets/images/proyectos/calendario.jpg"
-              alt="imagen del proyecto"
-              title="proyecto 3"
-            />
-            <div class="tarjeta__contenido">
-              <h3 class="tarjeta__titulo" id="titulo_proyecto_3">Biblioteca</h3>
-              <span class="tarjeta__divisor"></span>
-              <p
-                class="tarjeta__parrafo scroll scroll_fino"
-                aria-label="descripcion de proyecto personal"
-                aria-describedby="titulo_proyecto_3"
-              >
-                Biblioteca Virtual con Python flask con una propia seccion de Administración.
-              </p>
-            </div>
-          </article>
-
-          
-            <article
-            class="tarjeta"
-            aria-label="presentacion de proyecto personal"
-          >
-            <img
-              class="tarjeta__imagen"
-              src="./assets/images/proyectos/actual.png"
-              alt="imagen del proyecto"
-              title="proyecto 5"
-            />
-            <div class="tarjeta__contenido">
-              <h3 class="tarjeta__titulo" id="titulo_proyecto_3">Tienda Online </h3>
-              <span class="tarjeta__divisor"></span>
-              <p
-                class="tarjeta__parrafo scroll scroll_fino"
-                aria-label="descripcion de proyecto personal"
-                aria-describedby="titulo_proyecto_3"
-              >
-                Tienda online Farmacia Itati 2 www.farmaciaitati2sp.com; ademas de mantenimiento y marketing de dicha página.
-              </p>
-            </div>
-          </article>
-          
-          <article
-            class="tarjeta"
-            aria-label="presentacion de proyecto personal"
-          >
-            <img
-              class="tarjeta__imagen"
-              src="./assets/images/proyectos/gestion.png"
-              alt="imagen del proyecto"
-              title="proyecto 4"
-            />
-            <div class="tarjeta__contenido">
-              <h3 class="tarjeta__titulo" id="titulo_proyecto_4">Programa de gestión</h3>
-              <span class="tarjeta__divisor"></span>
-              <p
-                class="tarjeta__parrafo scroll scroll_fino scroll_gris"
-                aria-label="descripcion de proyecto personal"
-                aria-describedby="titulo_proyecto_4"
-              >
-                Lenguaje python. 
-              </p>
-            </div>
-          </article>
-          
         </div>
-      </article>
-      <!-- repaso del articulo proyectos -->
-    </main>
-    <!-- repaso de todo lo incluido en la etiqueta main -->
+        <div class="col-md-6 col-xl-3">
+          <article class="service-card h-100">
+            <div class="icon-wrap"><i class="bi bi-building-gear"></i></div>
+            <h3>Programas a medida</h3>
+            <p>Sistemas empresariales hechos para tu forma de trabajar: gestión, ventas, stock, clientes y procesos internos.</p>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <article class="service-card h-100">
+            <div class="icon-wrap"><i class="bi bi-graph-up-arrow"></i></div>
+            <h3>Marketing y redes</h3>
+            <p>Estrategia digital, contenido y redes sociales para atraer audiencia, generar demanda y convertirla en ventas.</p>
+          </article>
+        </div>
+        <div class="col-md-6 col-xl-3">
+          <article class="service-card h-100">
+            <div class="icon-wrap"><i class="bi bi-brush"></i></div>
+            <h3>Diseño gráfico</h3>
+            <p>Identidad, piezas comerciales y diseños que comunican valor, generan confianza y ayudan a facturar.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- Por ultimo deben agregar la etiqueta footer. 
-      En esta aparecera nuestra informacion de contacto y 
-      también inluiremos enlaces de navegacion y derechos. -->
-    <footer class="pie_de_pagina" role="contentinfo">
-      <!-- explicacion: la primer columna sera para nuestras redes,
-        cabe aclarar que la estructura sera similar en todos los casos y solo habrá pequeños cambios -->
-      <div class="pie_de_pagina__columna">
-        <h4 class="pie_de_pagina__titulo_columna">Mis redes</h4>
-        <ul class="enlaces enlaces_redes">
-          <li class="enlaces__item">
-            <a
-              class="enlaces__enlace enlaces__enlace_footer"
-              href="https://github.com/juan05bocek"
-              target="_blank"
-              ><img
-                class="enlaces__icono"
-                src="./assets/images/logos/github-logo.png"
-                alt="logo de github"
-                title="github"
-            /></a>
-          </li>
-          <li class="enlaces__item">
-            <a
-              class="enlaces__enlace enlaces__enlace_footer"
-              href="https://www.instagram.com"
-              target="_blank"
-            >
-              <img
-                class="enlaces__icono"
-                src="./assets/images/logos/ig-logo.png"
-                alt="logo de instagram"
-                title="instagram"
-              />
-            </a>
-          </li>
-          <li class="enlaces__item">
-            <a
-              class="enlaces__enlace enlaces__enlace_footer"
-              href="https://twitter.com/1394Alves"
-              target="_blank"
-              ><img
-                class="enlaces__icono"
-                src="./assets/images/logos/x-logo.png"
-                alt="logo de X"
-                title="X"
-            /></a>
-          </li>
-        </ul>
+  <section class="section section-alt" id="enfoque">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-6">
+          <p class="eyebrow">Enfoque</p>
+          <h2>No se trata solo de verse bien. Se trata de vender.</h2>
+          <p class="muted">
+            Trabajo cada proyecto con un objetivo comercial: que tu marca se vea profesional,
+            que tu tienda convierta, que tus sistemas ahorren tiempo y que tu comunicación
+            llegue a las personas correctas.
+          </p>
+          <div class="row g-3 mt-2">
+            <div class="col-sm-6">
+              <div class="stat-box">
+                <strong>Ventas</strong>
+                <span>Diseño y desarrollo pensados para convertir</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="stat-box">
+                <strong>A medida</strong>
+                <span>Soluciones adaptadas a tu negocio real</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="stat-box">
+                <strong>Presencia</strong>
+                <span>Marca, redes y mensajes que se recuerdan</span>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="stat-box">
+                <strong>Resultados</strong>
+                <span>Acciones orientadas a objetivos concretos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6">
+          <div class="quote-panel">
+            <p>“Generando ventas y alcanzando tus objetivos.”</p>
+            <span>Juan Bocek</span>
+          </div>
+        </div>
       </div>
-      <!-- explicacion: la segunda columna sera para nuestros medios de contacto  -->
-      <div class="pie_de_pagina__columna">
-        <h4 class="pie_de_pagina__titulo_columna">Contactame</h4>
-        <ul class="enlaces enlaces_vertical">
-          <li class="enlaces__item">
-            <a
-              class="enlaces__enlace enlaces__enlace_footer"
-              href="juanbocekchaco_argentina@hotmail.com"
-              target="_blank"
-              >Mail: juanchaco_argentina@outlook.com</a
-            >
-          </li>
-        </ul>
+    </div>
+  </section>
+
+  <section class="section" id="proceso">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Proceso</p>
+        <h2>De la consulta al resultado</h2>
       </div>
-      <!-- explicacion: la ultima columna sera para los enlaces de navegacion -->
-      <div class="pie_de_pagina__columna" role="navigation">
-        <h4 class="pie_de_pagina__titulo_columna">Secciones</h4>
-        <ul class="enlaces enlaces_vertical">
-          <li class="enlaces__item">
-            <a
-              class="enlaces__enlace enlaces__enlace_footer"
-              href="#presentacion"
-              >Inicio</a
-            >
-          </li>
-          <li class="enlaces__item">
-            <a class="enlaces__enlace enlaces__enlace_footer" href="#sobre-mi"
-              >Sobre mi</a
-            >
-          </li>
-          <li class="enlaces__item">
-            <a class="enlaces__enlace enlaces__enlace_footer" href="#proyectos"
-              >Proyectos</a
-            >
-          </li>
-        </ul>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span>01</span>
+            <h3>Consulta</h3>
+            <p>Me contás tu negocio, tu objetivo y qué necesitás resolver.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span>02</span>
+            <h3>Propuesta</h3>
+            <p>Definimos alcance, tiempos y la mejor solución para vender más.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span>03</span>
+            <h3>Desarrollo</h3>
+            <p>Diseño, programación y comunicación alineados a tu marca.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-card">
+            <span>04</span>
+            <h3>Lanzamiento</h3>
+            <p>Publicamos, medimos y ajustamos para seguir generando resultados.</p>
+          </div>
+        </div>
       </div>
-      <!-- por ultimo los derechos de la pagina -->
-      <div class="pie_de_pagina__copyright">
-        <p>©️Copyright 2026</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="consulta">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <p class="eyebrow">Consultas</p>
+          <h2>Contame tu proyecto</h2>
+          <p class="muted">
+            Completá el formulario y me llega el mensaje a
+            <a class="contact-mail" href="mailto:bocekjuan@gmail.com">bocekjuan@gmail.com</a>.
+            También podés escribirme por WhatsApp.
+          </p>
+          <ul class="contact-points">
+            <li><i class="bi bi-check2-circle"></i> Tiendas online y e-commerce</li>
+            <li><i class="bi bi-check2-circle"></i> Software empresarial a medida</li>
+            <li><i class="bi bi-check2-circle"></i> Marketing digital y redes</li>
+            <li><i class="bi bi-check2-circle"></i> Diseño gráfico comercial</li>
+          </ul>
+          <a class="btn btn-whatsapp btn-lg mt-3" href="https://wa.me/5493644174484?text=Hola%20Juan%20he%20visto%20tu%20porfolio%20y%20me%20comunico%20para%20" target="_blank" rel="noopener noreferrer">
+            <i class="bi bi-whatsapp"></i> Escribime por WhatsApp
+          </a>
+        </div>
+        <div class="col-lg-7">
+          <form class="contact-form" id="contactForm" action="https://formsubmit.co/bocekjuan@gmail.com" method="POST" novalidate>
+            <input type="hidden" name="_subject" value="Nueva consulta desde el portfolio de Juan Bocek" />
+            <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_captcha" value="false" />
+            <input type="text" name="_honey" class="d-none" tabindex="-1" autocomplete="off" />
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="nombre" name="nombre" required placeholder="Tu nombre" />
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label">Correo</label>
+                <input type="email" class="form-control" id="email" name="email" required placeholder="tu@email.com" />
+              </div>
+              <div class="col-md-6">
+                <label for="telefono" class="form-label">Teléfono</label>
+                <input type="tel" class="form-control" id="telefono" name="telefono" placeholder="Opcional" />
+              </div>
+              <div class="col-md-6">
+                <label for="servicio" class="form-label">Servicio</label>
+                <select class="form-select" id="servicio" name="servicio" required>
+                  <option value="" selected disabled>Elegí una opción</option>
+                  <option>Tienda online</option>
+                  <option>Programa empresarial a medida</option>
+                  <option>Marketing digital y redes</option>
+                  <option>Diseño gráfico</option>
+                  <option>Varios servicios</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label for="mensaje" class="form-label">Mensaje</label>
+                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required placeholder="Contame qué necesitás y cuál es tu objetivo"></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-gold btn-lg w-100" id="submitBtn">
+                  Enviar consulta
+                </button>
+              </div>
+              <div class="col-12">
+                <a class="btn btn-whatsapp btn-lg w-100" href="https://wa.me/5493644174484?text=Hola%20Juan%20he%20visto%20tu%20porfolio%20y%20me%20comunico%20para%20" target="_blank" rel="noopener noreferrer">
+                  <i class="bi bi-whatsapp"></i> Enviar mensaje por WhatsApp
+                </a>
+              </div>
+              <div class="col-12">
+                <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+              </div>
+            </div>
+          </form>
+        </div>
       </div>
-    </footer>
-    <!-- repaso de los elementos en el footer -->
-  </body>
+    </div>
+  </section>
+
+  <a class="whatsapp-float" href="https://wa.me/5493644174484?text=Hola%20Juan%20he%20visto%20tu%20porfolio%20y%20me%20comunico%20para%20" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3">
+      <p class="mb-0">© <span id="year"></span> Juan Bocek. Soluciones que venden y facturan.</p>
+      <a href="#inicio" class="footer-link">Volver arriba</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
 </html>
